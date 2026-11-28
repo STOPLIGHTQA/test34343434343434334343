@@ -1,0 +1,33 @@
+{
+  "name": "test34343434343434334343",
+  "description": "",
+  "spectralExtends": [],
+  "extends": [],
+  "formats": [
+    "oas2",
+    "oas3",
+    "oas3.0",
+    "oas3.1"
+  ],
+  "aliases": {},
+  "rules": {
+    "Rule1": {
+      "id": "2jkzNjk1L8CXzX3ot2Hvi",
+      "given": [
+        "$.info"
+      ],
+      "severity": "error",
+      "then": {
+        "function": "alphabetical",
+        "functionOptions": {
+          "keyedBy": "dfdfsd"
+        },
+        "field": "summary"
+      },
+      "name": "Rule1",
+      "description": "dfsdfsdfsd",
+      "message": "dfdfsd"
+    }
+  },
+  "extendedDefault": false
+}
