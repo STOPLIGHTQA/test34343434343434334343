@@ -1,0 +1,12 @@
+title: M1
+x-stoplight:
+  id: o6ivgwi1erjbl
+type: object
+required:
+  - id
+properties:
+  id:
+    type: string
+    x-stoplight:
+      id: 5xe80ksk6hq31
+    description: dfsfsdf

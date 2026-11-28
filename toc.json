@@ -1,0 +1,38 @@
+{
+  "collapseTableOfContents": false,
+  "items": [
+    {
+      "type": "item",
+      "title": "Article45454",
+      "uri": "/docs/Article45454.md"
+    },
+    {
+      "type": "divider",
+      "title": "APIS"
+    },
+    {
+      "type": "item",
+      "title": "API_3.1",
+      "uri": "/reference/API_3.1.yaml"
+    },
+    {
+      "type": "item",
+      "title": "API_3.0",
+      "uri": "/reference/API_3.0.json"
+    },
+    {
+      "type": "item",
+      "title": "API_2.0",
+      "uri": "/reference/API_2.0.yaml"
+    },
+    {
+      "type": "divider",
+      "title": "Schemas"
+    },
+    {
+      "type": "item",
+      "title": "M1",
+      "uri": "/models/M1.yaml"
+    }
+  ]
+}
